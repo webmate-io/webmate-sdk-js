@@ -8,7 +8,7 @@ import {Map} from 'immutable';
 import {Observable} from "rxjs";
 import {BrowserSessionScreenshotExtractionConfig} from "./browser-session-screenshot-extraction-config";
 import {FinishStoryActionAddArtifactData} from "./finish-story-action-add-artifact-data";
-import {v4 as uuid} from 'uuid';
+import {uuidV4} from "../commonutils/uuid";
 import {StartStoryActionAddArtifactData} from "./start-story-action-add-artifact-data";
 import {tap} from "rxjs/operators";
 import {BrowserSessionRef} from "./browser-session-ref";
@@ -83,7 +83,7 @@ export class BrowserSessionClient {
 
     public startAction(actionName: string): Observable<void> {
         let expeditionId = this.session.getOnlyAssociatedExpedition();
-        let spanId = uuid();
+        let spanId = uuidV4();
         let artifactData = new StartStoryActionAddArtifactData(actionName, spanId);
         return this.apiClient.startAction(expeditionId, artifactData).pipe(tap(() => {
             this.currentSpanIdsStack.push(spanId);
