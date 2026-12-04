@@ -12,7 +12,7 @@ import {map, mergeMap, retryWhen} from "rxjs/operators";
 import {ImagePool} from "../packagemgmt/image-pool";
 import {DevicePropertyNames} from "./device-properties";
 import {Package} from "../packagemgmt/package";
-import {v4 as uuid} from "uuid";
+import {uuidV4} from "../commonutils/uuid";
 
 /**
  * Facade to webmate's Device subsystem.
@@ -327,7 +327,7 @@ export class DeviceApiClient extends WebmateAPIClient {
         let params = Map({
             "deviceId": deviceId
         });
-        const installationId: string = uuid();
+        const installationId: string = uuidV4();
         const body = {
             [DevicePropertyNames.InstalledPackages]: {
                 "installationId": installationId,
