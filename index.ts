@@ -31,6 +31,7 @@ export * from './src/browsersession/browser-specification';
 export * from './src/browsersession/driver-specification';
 export * from './src/browsersession/expedition-spec';
 export * from './src/browsersession/expedition-spec-factory';
+export * from './src/browsersession/factrequest';
 export * from './src/browsersession/finish-story-action-add-artifact-data';
 export * from './src/browsersession/live-expedition-spec';
 export * from './src/browsersession/start-story-action-add-artifact-data';

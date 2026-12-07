@@ -15,6 +15,10 @@ export type FactType =
 export class FactRequest {
     constructor(public readonly factType: FactType, public readonly params?: any) {}
 
+    toJSON?(): any {
+        return this.asJson();
+    }
+
     asJson(): any {
         const json: any = {
             'factType': this.factType
