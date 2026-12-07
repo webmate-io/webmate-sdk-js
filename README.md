@@ -1,4 +1,4 @@
-# webmate JavaScript and TypeScript SDK <img src="https://avatars.githubusercontent.com/u/13346605" alt="webmate logo" width="28"/> [![Build Status](https://www.travis-ci.com/webmate-io/webmate-sdk-js.svg?branch=master)](https://www.travis-ci.com/webmate-io/webmate-sdk-js) ![npm](https://img.shields.io/npm/v/webmate-sdk-js)
+# webmate JavaScript and TypeScript SDK <img src="https://avatars.githubusercontent.com/u/13346605" alt="webmate logo" width="28"/> ![npm](https://img.shields.io/npm/v/webmate-sdk-js)
 
 The webmate SaaS test automation platform provides testing services for testers and developers of web applications.
 This SDK contains wrapper code used to call the webmate API from JavaScript and TypeScript applications.
@@ -20,7 +20,7 @@ This release is also distributed via npm under the package name webmate-sdk-js.
 To use the SDK we recommend to install it via npm:
 
 ```bash
-$ npm install webmate-sdk-js --save
+npm install webmate-sdk-js
 ```
 
 To use the SDK afterwards, import it into your test files as follows:
@@ -40,9 +40,8 @@ In TypeScript, you can also import the necessary type-definitions or classes dir
 ```ts
 import {
     BrowserSessionId,
-    BrowserSessionStateExtractionConfig, CrossbrowserJobInput, OptViewPortDimension,
-    ProjectId, ScreenshotConfig,
-    WarmUpConfig,
+    BrowserSessionScreenshotExtractionConfig, BrowserSessionStateExtractionConfig,
+    BrowserSessionWarmUpConfig, CrossbrowserJobInput, Dimension, ProjectId,
     WebmateAPISession, WebmateAuthInfo, WebmateEnvironment
 } from "webmate-sdk-js";
 ```
@@ -67,4 +66,4 @@ Please contact Testfabrik (info@testfabrik.com) if you are interested in evaluat
 ## webmate API
 
 Although, the SDK provides a number of features and convenience wrappers it doesn't exhaust the full potential of the webmate API.
-See the REST API [Swagger documentation](https://app.webmate.io/api/swagger) for a comprehensive summary of the webmate functionalities.
+See the REST API [Swagger documentation](https://app.webmate.io/swagger) for a comprehensive summary of the webmate functionalities.
