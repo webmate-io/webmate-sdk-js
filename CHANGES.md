@@ -2,7 +2,7 @@
 
 All notable changes to the webmate JavaScript SDK will be documented in this file.
 
-## [Unreleased]
+## [0.35.0] - 2026-12-07
 ### New Features
 - New method `packages.deletePackage` that deletes a package
 ### Bug Fixes
@@ -10,7 +10,8 @@ All notable changes to the webmate JavaScript SDK will be documented in this fil
 - `DeviceClient.installAppOnDevice` now installs the package's `origPackageId` instead of the package document id when `instrumented` is false, so the installation succeeds and the wait for it completes.
 - `DeviceClient.installAppOnDevice` now waits for the installation it requested (matched by installation id) instead of returning as soon as the device reports any finished installation of the same package. It fails immediately if the device reports the installation as failed, and with a descriptive error on timeout.
 - Support platform strings without an OS version, such as `LINUX`. `Platform.platformVersion` is now optional.
-- Update UUID to 11.1.1 while preserving CommonJS and TypeScript 4.2 build compatibility.
+### Dependency Updates
+- Update runtime dependencies, including Axios 1.20.0, Immutable.js 3.8.4, and UUID 11.1.1. Preserve CommonJS and TypeScript 4.2 build compatibility.
 
 ## [0.34.0] - 2026-9-9
 ### New Features

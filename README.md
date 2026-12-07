@@ -11,7 +11,7 @@ This release provides wrappers for the following tasks:
 * There is a convenience builder for a BrowserSessionCrossbrowserAnalysis job that may be used to compare the layout of states / web pages from multiple Selenium sessions.
 * There is a convenience builder for a BrowserSessionRegressionAnalysis job that may be used to compare the layout of states / web pages from multiple Selenium sessions.
 
-For a complete list of recent changes, please refer to the [changelog](CHANGES.md).
+Starting with version 0.35.0, platform responses such as `LINUX` can omit the OS version. Check whether `Platform.platformVersion` is defined before using it. See the [changelog](CHANGES.md#0350---2026-12-07) for the full release notes.
 
 
 ## Using the SDK in your Project
