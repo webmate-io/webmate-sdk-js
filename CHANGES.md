@@ -2,6 +2,10 @@
 
 All notable changes to the webmate JavaScript SDK will be documented in this file.
 
+## [Unreleased]
+### Bug Fixes
+- Export `FactRequest` and `FactType` from the package and serialize `requestedFacts` parameters as `params.value` when creating a browser session state.
+
 ## [0.35.0] - 2026-12-07
 ### New Features
 - New method `packages.deletePackage` that deletes a package
